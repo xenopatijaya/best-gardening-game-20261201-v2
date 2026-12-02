@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberloom Garden 2 — 12 crops, 32 beds, greenhouse, pests, live market, breeding</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #17351f; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #game { display: block; touch-action: none; box-shadow: 0 0 40px rgba(0,0,0,0.55); }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Emberloom Garden 2: grow 12 crops in 32 beds and a greenhouse, fight pests with ladybugs, trade on a live market, breed hybrids and fill 8 festival quests"></canvas>
+<p id="status" role="status" aria-live="polite">Emberloom Garden 2. Press Enter to start gardening.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
